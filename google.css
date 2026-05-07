@@ -1,0 +1,97 @@
+#harf1{
+    color: brown;
+}
+
+#harf2{
+    color: blue;
+}
+
+#harf3{
+    color: chocolate;
+}
+
+#harf4{
+    color: cornflowerblue;
+}
+
+#harf5{
+    color: crimson;
+}
+ 
+#harf6{
+    color: darkmagenta;
+}
+
+/* Sayfanın tamamını kapsayan body ayarları */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column; /* İçindekileri alt alta dizer */
+    align-items: center;    /* Yatayda tam ortaya hizalar */
+    justify-content: center; /* Dikeyde tam ortaya hizalar */
+    height: 100vh;          /* Sayfanın tüm yüksekliğini kullanır */
+    font-family: Arial, sans-serif;
+}
+
+/* Google Logosunun (h1) ayarları */
+h1 {
+    font-size: 90px;        /* Logoyu büyüttük */
+    margin-bottom: 20px;    /* Arama kutusuyla arasına boşluk */
+    letter-spacing: -5px;   /* Harfleri birbirine yaklaştırdık */
+}
+
+/* Arama Formu Konteynırı */
+.search-container {
+    display: flex;
+    flex-direction: column; /* Input ve butonları alt alta koyar */
+    align-items: center;
+    width: 100%;
+}
+
+/* Arama Kutusu (Input'un etrafındaki div) */
+.search-box {
+    display: flex;
+    align-items: center;
+    width: 584px;
+    height: 44px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    padding: 0 15px;
+    margin-bottom: 20px;
+    transition: box-shadow 0.2s;
+}
+
+.search-box:hover {
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    border-color: rgba(223,225,229,0);
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+}
+
+/* Butonların yan yana durması için */
+.buttons-wrapper {
+    display: flex;
+    gap: 12px; /* Butonlar arası boşluk */
+}
+
+button {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    padding: 0 16px;
+    height: 36px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    border: 1px solid #dadce0;
+    color: #202124;
+}
